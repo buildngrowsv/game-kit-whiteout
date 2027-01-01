@@ -1,0 +1,47 @@
+{
+  "game": "whiteout",
+  "study": "https://genflick.com/blog/research/whiteout-87-snow-driving-physics",
+  "revision": "Whiteout ’87 · B6",
+  "protocol": "Compare two numerical runs on winter tyres at 60 updates per second. Inputs count from zero. Speed is sampled after one braking step. Ice entries count completed steps in order of first contact by each wheel. Braking distance follows the driven path, while station follows the road.",
+  "limits": "Both passes cleared the plough. Fixed scenery obstacles were omitted. The later pass changes entry speed, road position and surface together. Its extra distance cannot be assigned to ice alone.",
+  "observations": {
+    "hz": 60,
+    "stops": [
+      {
+        "lift": 228,
+        "brake": 238,
+        "speedMps": 17.025218491283937,
+        "brakingM": 18.879844563775137,
+        "stationM": 55.39726113736917,
+        "iceEntry": []
+      },
+      {
+        "lift": 238,
+        "brake": 248,
+        "speedMps": 17.641924340385557,
+        "brakingM": 27.562019802214273,
+        "stationM": 66.99708727263669,
+        "iceEntry": [
+          333,
+          334,
+          357,
+          359
+        ]
+      }
+    ]
+  },
+  "expected": {
+    "delaySeconds": 0.167,
+    "speedChangeMps": 0.62,
+    "extraBrakingM": 8.68,
+    "stationChangeM": 11.6,
+    "coastSteps": [
+      10,
+      10
+    ],
+    "mixedSurfaceSeconds": [
+      0,
+      0.433
+    ]
+  }
+}

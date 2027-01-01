@@ -1,0 +1,297 @@
+{
+  "id": "whiteout",
+  "version": "1.0.0",
+  "title": {
+    "en": "Whiteout ’87",
+    "de": "Whiteout ’87",
+    "es": "Whiteout ’87",
+    "fr": "Whiteout ’87",
+    "it": "Whiteout ’87",
+    "pt-BR": "Whiteout ’87",
+    "nl": "Whiteout ’87",
+    "pl": "Whiteout ’87",
+    "tr": "Whiteout ’87",
+    "ar": "Whiteout ’87",
+    "id": "Whiteout ’87",
+    "ja": "Whiteout ’87",
+    "ko": "Whiteout ’87",
+    "th": "Whiteout ’87",
+    "vi": "Whiteout ’87",
+    "zh-TW": "Whiteout ’87"
+  },
+  "settings": [
+    {
+      "key": "snowLine",
+      "type": "number",
+      "min": -20,
+      "max": 90,
+      "step": 1,
+      "default": 12,
+      "label": {
+        "en": "Snow line (m above dam road)",
+        "de": "Schneegrenze (m über der Staumauerstraße)",
+        "es": "Cota de nieve (m sobre la vía de la presa)",
+        "fr": "Limite de neige (m au-dessus de la route du barrage)",
+        "it": "Limite della neve (m sopra la strada della diga)",
+        "pt-BR": "Linha de neve (m acima da estrada da barragem)",
+        "nl": "Sneeuwgrens (m boven de stuwdamweg)",
+        "pl": "Granica śniegu (m nad drogą przy zaporze)",
+        "tr": "Kar sınırı (baraj yolundan itibaren m)",
+        "ar": "حد الثلج (م فوق طريق السد)",
+        "id": "Batas salju (m di atas jalan bendungan)",
+        "ja": "積雪線（ダム道路からの高さ、m）",
+        "ko": "적설선 (댐 도로 기준 m)",
+        "th": "แนวหิมะ (ม. เหนือถนนเขื่อน)",
+        "vi": "Ranh giới tuyết (m trên đường đập)",
+        "zh-TW": "雪線（高於水壩道路的公尺數）"
+      }
+    },
+    {
+      "key": "dispatch",
+      "type": "select",
+      "label": {
+        "en": "Rescue radio call",
+        "de": "Rettungsfunkspruch",
+        "es": "Llamada de rescate",
+        "fr": "Appel de secours",
+        "it": "Chiamata di soccorso",
+        "pt-BR": "Chamada de resgate",
+        "nl": "Noodoproep",
+        "pl": "Wezwanie ratunkowe",
+        "tr": "Kurtarma çağrısı",
+        "ar": "نداء الإنقاذ اللاسلكي",
+        "id": "Panggilan radio penyelamatan",
+        "ja": "救助の無線連絡",
+        "ko": "구조 무전",
+        "th": "วิทยุขอความช่วยเหลือ",
+        "vi": "Cuộc gọi cứu hộ",
+        "zh-TW": "救援無線電呼叫"
+      },
+      "default": "dam",
+      "options": [
+        {
+          "value": "dam",
+          "label": {
+            "en": "Dam",
+            "de": "Staumauer",
+            "es": "Presa",
+            "fr": "Barrage",
+            "it": "Diga",
+            "pt-BR": "Barragem",
+            "nl": "Stuwdam",
+            "pl": "Zapora",
+            "tr": "Baraj",
+            "ar": "السد",
+            "id": "Bendungan",
+            "ja": "ダム",
+            "ko": "댐",
+            "th": "เขื่อน",
+            "vi": "Đập",
+            "zh-TW": "水壩"
+          }
+        },
+        {
+          "value": "ridge",
+          "label": {
+            "en": "Ridge",
+            "de": "Grat",
+            "es": "Cresta",
+            "fr": "Crête",
+            "it": "Crinale",
+            "pt-BR": "Crista",
+            "nl": "Bergkam",
+            "pl": "Grań",
+            "tr": "Sırt",
+            "ar": "القمة",
+            "id": "Punggung bukit",
+            "ja": "尾根",
+            "ko": "능선",
+            "th": "สันเขา",
+            "vi": "Sống núi",
+            "zh-TW": "山脊"
+          }
+        }
+      ]
+    },
+    {
+      "key": "tyres",
+      "type": "select",
+      "label": {
+        "en": "Tyres",
+        "de": "Reifen",
+        "es": "Neumáticos",
+        "fr": "Pneus",
+        "it": "Pneumatici",
+        "pt-BR": "Pneus",
+        "nl": "Banden",
+        "pl": "Opony",
+        "tr": "Lastikler",
+        "ar": "الإطارات",
+        "id": "Ban",
+        "ja": "タイヤ",
+        "ko": "타이어",
+        "th": "ยางรถ",
+        "vi": "Lốp xe",
+        "zh-TW": "輪胎"
+      },
+      "default": "winter",
+      "options": [
+        {
+          "value": "winter",
+          "label": {
+            "en": "Winter",
+            "de": "Winterreifen",
+            "es": "De invierno",
+            "fr": "Hiver",
+            "it": "Invernali",
+            "pt-BR": "De inverno",
+            "nl": "Winterbanden",
+            "pl": "Zimowe",
+            "tr": "Kış",
+            "ar": "شتوية",
+            "id": "Musim dingin",
+            "ja": "冬用",
+            "ko": "겨울용",
+            "th": "ฤดูหนาว",
+            "vi": "Mùa đông",
+            "zh-TW": "雪地胎"
+          }
+        },
+        {
+          "value": "studs",
+          "label": {
+            "en": "Studded",
+            "de": "Spikes",
+            "es": "Con clavos",
+            "fr": "Cloutés",
+            "it": "Chiodati",
+            "pt-BR": "Com pregos",
+            "nl": "Spijkerbanden",
+            "pl": "Kolcowane",
+            "tr": "Çivili",
+            "ar": "مرصعة بمسامير",
+            "id": "Berpaku",
+            "ja": "スパイク",
+            "ko": "스터드",
+            "th": "มีหมุด",
+            "vi": "Đinh",
+            "zh-TW": "釘胎"
+          }
+        }
+      ]
+    },
+    {
+      "key": "pulseMix",
+      "type": "number",
+      "min": 0,
+      "max": 100,
+      "step": 5,
+      "default": 85,
+      "label": {
+        "en": "Pulse volume before tram restart (%)",
+        "de": "Pulslautstärke vor Seilbahnstart (%)",
+        "es": "Volumen del pulso antes de reactivar el teleférico (%)",
+        "fr": "Volume des pulsations avant le retour du téléphérique (%)",
+        "it": "Volume del battito prima del riavvio della funivia (%)",
+        "pt-BR": "Volume da pulsação antes de religar o teleférico (%)",
+        "nl": "Volume van de hartslag vóór de herstart van de kabelbaan (%)",
+        "pl": "Głośność pulsu przed uruchomieniem kolejki (%)",
+        "tr": "Teleferik çalışmadan önce nabız sesi (%)",
+        "ar": "مستوى صوت النبض قبل إعادة تشغيل التلفريك (%)",
+        "id": "Volume denyut sebelum kereta gantung menyala kembali (%)",
+        "ja": "ロープウェイ再始動前の鼓動の音量 (%)",
+        "ko": "케이블카 재가동 전 박동 음량 (%)",
+        "th": "ระดับเสียงชีพจรก่อนกระเช้าเริ่มเดินอีกครั้ง (%)",
+        "vi": "Âm lượng nhịp đập trước khi cáp treo chạy lại (%)",
+        "zh-TW": "纜車重新啟動前的脈動音量 (%)"
+      }
+    },
+    {
+      "key": "tramFade",
+      "type": "number",
+      "min": 10,
+      "max": 200,
+      "step": 5,
+      "default": 100,
+      "label": {
+        "en": "Tram music fade time (%)",
+        "de": "Überblenddauer der Seilbahnmusik (%)",
+        "es": "Tiempo de transición de la música del teleférico (%)",
+        "fr": "Durée du fondu musical du téléphérique (%)",
+        "it": "Durata della dissolvenza della musica della funivia (%)",
+        "pt-BR": "Duração da transição musical do teleférico (%)",
+        "nl": "Overgangsduur van de kabelbaanmuziek (%)",
+        "pl": "Czas przejścia muzyki kolejki (%)",
+        "tr": "Teleferik müziği geçiş süresi (%)",
+        "ar": "مدة تدرج موسيقى التلفريك (%)",
+        "id": "Durasi transisi musik kereta gantung (%)",
+        "ja": "ロープウェイの音楽のフェード時間 (%)",
+        "ko": "케이블카 음악 전환 시간 (%)",
+        "th": "ระยะเวลาเปลี่ยนเพลงกระเช้า (%)",
+        "vi": "Thời gian chuyển nhạc cáp treo (%)",
+        "zh-TW": "纜車音樂淡入時間 (%)"
+      }
+    },
+    {
+      "key": "scoreSheet",
+      "type": "text",
+      "label": {
+        "en": "Advanced cue sheet edits (JSON) · leave blank to use cues.json",
+        "de": "Erweiterte Anpassungen am Tonplan (JSON) · leer lassen für cues.json",
+        "es": "Edición avanzada de señales de sonido (JSON) · dejar vacío para usar cues.json",
+        "fr": "Modifications avancées de la feuille de repérage (JSON) · laisser vide pour utiliser cues.json",
+        "it": "Modifiche avanzate alla scaletta audio (JSON) · lascia vuoto per usare cues.json",
+        "pt-BR": "Edição avançada das entradas de áudio (JSON) · deixe em branco para usar cues.json",
+        "nl": "Geavanceerde aanpassingen aan het geluidsschema (JSON) · houd leeg voor cues.json",
+        "pl": "Zaawansowana edycja listy wejść audio (JSON) · zostaw puste, aby użyć cues.json",
+        "tr": "Gelişmiş ses çizelgesi düzenlemeleri (JSON) · cues.json için boş bırakın",
+        "ar": "تعديلات متقدمة على جدول إشارات الصوت (JSON) · اترك الحقل فارغًا لاستخدام cues.json",
+        "id": "Suntingan lanjutan untuk penanda audio (JSON) · kosongkan untuk memakai cues.json",
+        "ja": "音響キューシートの詳細編集（JSON）· 空欄で cues.json を使用",
+        "ko": "오디오 큐시트 고급 편집(JSON) · 비워 두면 cues.json 사용",
+        "th": "แก้ไขคิวเสียงขั้นสูง (JSON) · เว้นว่างเพื่อใช้ cues.json",
+        "vi": "Chỉnh sửa nâng cao bảng tín hiệu âm thanh (JSON) · để trống để dùng cues.json",
+        "zh-TW": "進階音效提示表編輯 (JSON) · 留空即使用 cues.json"
+      },
+      "default": "",
+      "maxLength": 8192
+    }
+  ],
+  "assets": [
+    {
+      "kind": "model",
+      "key": "rescue",
+      "path": "assets/rescue.glb",
+      "source": "Genflick procedural model in models/",
+      "license": "MIT"
+    },
+    {
+      "kind": "texture",
+      "key": "tarmac",
+      "path": "assets/tarmac.png",
+      "source": "Genflick procedural surface in materials/",
+      "license": "MIT"
+    },
+    {
+      "kind": "texture",
+      "key": "serein",
+      "path": "assets/serein.png",
+      "source": "Genflick procedural surface in materials/",
+      "license": "MIT"
+    },
+    {
+      "kind": "texture",
+      "key": "sluice",
+      "path": "assets/sluice.png",
+      "source": "Genflick procedural surface in materials/",
+      "license": "MIT"
+    },
+    {
+      "kind": "texture",
+      "key": "cirque",
+      "path": "assets/cirque.png",
+      "source": "Genflick procedural surface in materials/",
+      "license": "MIT"
+    }
+  ]
+}
